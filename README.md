@@ -109,7 +109,7 @@ Each response includes intent, confidence, latency, and source citations to the 
 ### Path A. Mock mode (no API key, no Chroma)
 
 ```bash
-git clone https://github.com/travisezell/BUS4-118-Capstone-.git
+git clone (https://github.com/shrenilsoni/IT-Support-Multi-Agent-Capstone).git
 cd BUS4-118-Capstone-
 npm install
 npm test           # 22/22 scenarios should pass
